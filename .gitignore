@@ -1,0 +1,6 @@
+.venv/
+data/
+checkpoints/
+tools/
+PLAN.md 
+__pycache__/.
