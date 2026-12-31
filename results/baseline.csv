@@ -1,0 +1,5 @@
+target,model,rmse,r2,corr
+valence,average,0.299,-0.019,
+valence,ridge,0.233,0.381,0.624
+arousal,average,0.324,-0.0,
+arousal,ridge,0.247,0.419,0.652
