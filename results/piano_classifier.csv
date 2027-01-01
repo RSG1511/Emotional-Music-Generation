@@ -1,0 +1,3 @@
+model,valence,arousal,all 4 moods
+DEAM only,0.503,0.689,0.318
+fine-tuned on piano,0.722,0.907,0.682
